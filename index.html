@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Untamed Beauty • Red Dead Redemption 2</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏔️</span>
+                RED DEAD
+                <span class="logo-accent">BEAUTY</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#landscapes" class="nav-link">Landscapes</a></li>
+                <li><a href="#wildlife" class="nav-link">Wildlife</a></li>
+                <li><a href="#atmosphere" class="nav-link">Atmosphere</a></li>
+                <li><a href="#stories" class="nav-link">Stories</a></li>
+            </ul>
+            <button class="nav-button" onclick="saddleUp()">
+                Saddle Up
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">A Masterpiece of the American West</div>
+            
+            <h1 class="hero-title" id="typewriter">The Untamed Beauty</h1>
+            <p class="hero-subtitle" id="subtitle">of Red Dead Redemption 2</p>
+            
+            <div class="hero-description">
+                Where every sunset bleeds gold across endless prairies, where rivers sing ancient songs, 
+                and the wind carries the last whispers of a vanishing frontier. 
+                A world so alive it breathes.
+            </div>
+            
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="beginJourney()">
+                    Begin the Journey
+                </button>
+                <button class="btn-secondary" onclick="watchTrailer()">
+                    Watch the Horizon
+                </button>
+            </div>
+            
+            <div class="scroll-hint">
+                <span>Scroll to wander</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+        
+        <!-- Floating western elements -->
+        <div class="floating-element eagle" style="top: 15%; left: 8%; animation-delay: 0s;">🦅</div>
+        <div class="floating-element horse" style="top: 70%; right: 10%; animation-delay: 1.5s;">🐎</div>
+        <div class="floating-element campfire" style="bottom: 20%; left: 15%; animation-delay: 3s;">🔥</div>
+    </section>
+
+    <!-- LANDSCAPES SECTION -->
+    <section id="landscapes" class="section">
+        <div class="section-header">
+            <h2>Untamed Landscapes</h2>
+            <p>From snow-capped peaks to golden plains — nature herself is the true protagonist.</p>
+        </div>
+        
+        <div class="cards-grid">
+            <!-- Card 1 -->
+            <div class="beauty-card">
+                <div class="card-image" style="background-image: url('https://picsum.photos/id/1015/800/600')"></div>
+                <div class="card-content">
+                    <h3>Ambarino's Frozen Majesty</h3>
+                    <p>The mountains wear their winter crown like old kings. Every ridge catches the light differently, painting the sky in impossible hues of rose and indigo.</p>
+                    <div class="card-footer">The Grizzlies • Eternal &amp; Unforgiving</div>
+                </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="beauty-card">
+                <div class="card-image" style="background-image: url('https://picsum.photos/id/133/800/600')"></div>
+                <div class="card-content">
+                    <h3>Lemoyne's Whispering Swamps</h3>
+                    <p>Cypress trees draped in Spanish moss sway like ghosts. The water is a black mirror reflecting thunderheads and fireflies dancing in perfect silence.</p>
+                    <div class="card-footer">Bayou • Mysterious &amp; Lush</div>
+                </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="beauty-card">
+                <div class="card-image" style="background-image: url('https://picsum.photos/id/1016/800/600')"></div>
+                <div class="card-content">
+                    <h3>New Hanover's Golden Plains</h3>
+                    <p>Endless grass bends beneath the wind like a living sea. At dusk the horizon ignites, and you swear the earth itself is saying goodbye to the sun.</p>
+                    <div class="card-footer">The Heartlands • Wild &amp; Free</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WILDLIFE SECTION -->
+    <section id="wildlife" class="section section-dark">
+        <div class="section-header">
+            <h2>Living Symphony</h2>
+            <p>Every creature has its own story. The world feels more alive here than anywhere else.</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="beauty-card wildlife-card">
+                <div class="card-icon">🦌</div>
+                <h3>White-tailed Deer</h3>
+                <p>They move like liquid through the underbrush. One moment they’re statues in the mist, the next they vanish like a dream you almost remember.</p>
+            </div>
+            <div class="beauty-card wildlife-card">
+                <div class="card-icon">🐺</div>
+                <h3>Timber Wolves</h3>
+                <p>At night their howls weave through the pines. Not threats — just the ancient heartbeat of the wilderness calling its children home.</p>
+            </div>
+            <div class="beauty-card wildlife-card">
+                <div class="card-icon">🦅</div>
+                <h3>Bald Eagles</h3>
+                <p>They ride the thermals above the canyons like kings surveying their kingdom. When one dives, the whole sky seems to hold its breath.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATMOSPHERE SECTION -->
+    <section id="atmosphere" class="section">
+        <div class="section-header">
+            <h2>Breathing Atmosphere</h2>
+            <p>Weather isn’t just weather. It’s emotion painted across the sky.</p>
+        </div>
+        
+        <div class="atmosphere-grid">
+            <div class="atmosphere-item">
+                <div class="weather-icon">🌅</div>
+                <h3>Golden Hour Magic</h3>
+                <p>The sun doesn’t set — it performs. Rays slice through dust and pine needles like divine fingers blessing the land.</p>
+            </div>
+            <div class="atmosphere-item">
+                <div class="weather-icon">🌧️</div>
+                <h3>Thunderstorms</h3>
+                <p>Lightning cracks the sky open. Rain turns the world into watercolor, and suddenly every rock and leaf has a story to tell.</p>
+            </div>
+            <div class="atmosphere-item">
+                <div class="weather-icon">❄️</div>
+                <h3>Snow in the Mountains</h3>
+                <p>Soft, silent, and sacred. The world becomes hushed, wrapped in a white blanket that makes every hoofbeat feel like the first sound ever made.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STORIES SECTION -->
+    <section id="stories" class="section section-dark">
+        <div class="section-header">
+            <h2>Stories Carved in Dust</h2>
+            <p>Beauty isn’t only what you see — it’s what you feel when the credits roll.</p>
+        </div>
+        
+        <div class="journal">
+            <div class="journal-entry" id="quote-1">
+                <p class="quote">"I have loved this land... every rock, every tree, every blade of grass. Even when it tried to kill me."</p>
+                <span class="author">— Arthur Morgan’s Journal</span>
+            </div>
+            <div class="journal-entry hidden" id="quote-2">
+                <p class="quote">"The world is a beautiful place, but it’s also cruel. That’s what makes the beauty matter."</p>
+                <span class="author">— Dutch van der Linde</span>
+            </div>
+            <div class="journal-entry hidden" id="quote-3">
+                <p class="quote">"Out here, the stars feel closer. Like they’re whispering secrets only cowboys can hear."</p>
+                <span class="author">— John Marston</span>
+            </div>
+        </div>
+        
+        <button class="btn-journal" onclick="nextQuote()">Turn the Page →</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>A love letter to the most beautiful game ever made.<br>
+        Crafted with reverence for Rockstar Games and the American frontier.</p>
+        <div class="footer-links">
+            <a href="https://www.rockstargames.com/reddeadredemption2" target="_blank">Official Site</a>
+            <span class="separator">•</span>
+            Made for Visual Studio Code
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
